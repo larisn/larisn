@@ -1,8 +1,11 @@
-## welcome, my name is Larissa :)
-React | TypeScript | Next.js | Tailwind | Styled Components | Sass | Radix | MERN | UX/UI
+## Olá, me chamo Larissa :)
 
-- 👩🏻‍💻 Software Developer & Product Designer
-- 🎓 Bachelor's degree in Software Engineering
+Product Designer · UX Research, testes de usabilidade e prototipação · Background em front-end (React, TypeScript)
+
+- 🎨 Product Designer em um produto B2B: pesquisa com clientes, testes de usabilidade e protótipos funcionais
+- 👩🏻‍💻 Cerca de 3 anos como desenvolvedora front-end
+- 🎓 Engenharia de Software, conclusão em dez/2026
+- 🌐 Portfólio: [larisn.vercel.app](https://larisn.vercel.app)
 
 <div style="display: inline_block">
   <a href="https://www.linkedin.com/in/larisn/"><img src="https://github.com/larisn/larisn/blob/main/icons/Frame%2018.png" target="_blank"></a>
